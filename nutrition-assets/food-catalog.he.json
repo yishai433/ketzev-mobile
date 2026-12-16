@@ -1,0 +1,2551 @@
+{
+  "version": 1,
+  "locale": "he-IL",
+  "nutritionBasis": "estimates-per-100g",
+  "categories": {
+    "carbs": "פחמימות ולחמים",
+    "vegetables": "ירקות",
+    "fruit": "פירות",
+    "meat": "בשר ועוף",
+    "fish": "דגים",
+    "canned": "שימורים",
+    "dairy": "גבינות ומוצרי חלב",
+    "eggs": "ביצים",
+    "legumes": "קטניות",
+    "dishes": "מנות ביתיות",
+    "pantry": "ממרחים ותוספות",
+    "drinks": "משקאות",
+    "snacks": "נשנושים"
+  },
+  "mealSuggestions": {
+    "breakfast": [
+      "egg",
+      "fried-egg",
+      "omelette",
+      "scrambled-egg",
+      "shakshuka",
+      "toast",
+      "bread",
+      "rye-bread",
+      "whole-pita",
+      "spelt-bread",
+      "challah",
+      "cottage",
+      "white-cheese",
+      "quark",
+      "labneh",
+      "feta",
+      "cheese",
+      "yogurt",
+      "greek-yogurt",
+      "oats",
+      "granola",
+      "pancake",
+      "burekas",
+      "jahnun",
+      "malawach",
+      "coffee",
+      "tea",
+      "milk",
+      "orange-juice",
+      "banana",
+      "apple",
+      "avocado",
+      "cucumber",
+      "tomato",
+      "israeli-breakfast"
+    ],
+    "lunch": [
+      "chicken",
+      "ptitim",
+      "rice",
+      "shawarma",
+      "schnitzel",
+      "meatballs",
+      "mujadara",
+      "couscous",
+      "salmon",
+      "fish",
+      "potato",
+      "baked-potato",
+      "pasta",
+      "rice-brown",
+      "lentils",
+      "beans",
+      "hummus",
+      "tahini",
+      "salad",
+      "tomato",
+      "cucumber",
+      "pargit",
+      "turkey-breast",
+      "beef-roast",
+      "kebab",
+      "chicken-baked",
+      "tilapia",
+      "sea-bream",
+      "chraime",
+      "stuffed-pepper",
+      "bulgur",
+      "lentil-soup",
+      "canned-corn",
+      "canned-peas",
+      "eggplant",
+      "broccoli",
+      "sabra-salad",
+      "tabbouleh"
+    ],
+    "dinner": [
+      "omelette",
+      "fried-egg",
+      "tuna",
+      "tuna-salad",
+      "cottage",
+      "bread",
+      "white-cheese",
+      "labneh",
+      "cheese",
+      "hummus",
+      "salad",
+      "soup",
+      "tomato",
+      "cucumber",
+      "avocado",
+      "tofu",
+      "toast",
+      "fish",
+      "shakshuka",
+      "feta",
+      "ricotta",
+      "mozzarella",
+      "sardines",
+      "tuna-oil",
+      "cod",
+      "canned-chickpeas",
+      "canned-beans",
+      "lentil-soup",
+      "egg-salad",
+      "sambusak",
+      "baba-ganoush",
+      "sabra-salad",
+      "pickles",
+      "olives",
+      "edamame"
+    ],
+    "snack": [
+      "apple",
+      "banana",
+      "date",
+      "almond",
+      "yogurt",
+      "cookie",
+      "coffee",
+      "cottage",
+      "bread",
+      "fruit",
+      "orange",
+      "crackers",
+      "chocolate",
+      "peanut",
+      "pear",
+      "grapes",
+      "watermelon",
+      "melon",
+      "mango",
+      "pomegranate",
+      "peach",
+      "clementine",
+      "walnut",
+      "rice-cakes",
+      "cucumber",
+      "carrot",
+      "pepper",
+      "greek-yogurt",
+      "tea",
+      "bamba",
+      "popcorn",
+      "orange-juice"
+    ]
+  },
+  "foods": [
+    {
+      "id": "rice",
+      "name": "אורז לבן מבושל",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 130,
+        "proteinG": 2.7,
+        "carbsG": 28.2,
+        "fatG": 0.3,
+        "fiberG": 0.4,
+        "sodiumMg": 1
+      },
+      "aliases": [
+        "אורז",
+        "אורז לבן"
+      ],
+      "portions": [
+        [
+          "cup",
+          "כוס מבושלת",
+          158
+        ]
+      ]
+    },
+    {
+      "id": "chicken",
+      "name": "חזה עוף צלוי",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 165,
+        "proteinG": 31,
+        "carbsG": 0,
+        "fatG": 3.6,
+        "fiberG": 0,
+        "sodiumMg": 74
+      },
+      "aliases": [
+        "חזה עוף"
+      ]
+    },
+    {
+      "id": "potato",
+      "name": "תפוח אדמה מבושל",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 87,
+        "proteinG": 1.9,
+        "carbsG": 20.1,
+        "fatG": 0.1,
+        "fiberG": 1.8,
+        "sodiumMg": 4
+      },
+      "portions": [
+        [
+          "s",
+          "קטן",
+          100
+        ],
+        [
+          "m",
+          "בינוני",
+          150
+        ],
+        [
+          "l",
+          "גדול",
+          250
+        ]
+      ]
+    },
+    {
+      "id": "lettuce",
+      "name": "חסה",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 15,
+        "proteinG": 1.4,
+        "carbsG": 2.9,
+        "fatG": 0.2,
+        "fiberG": 1.3,
+        "sodiumMg": 28
+      }
+    },
+    {
+      "id": "tomato",
+      "name": "עגבנייה",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 18,
+        "proteinG": 0.9,
+        "carbsG": 3.9,
+        "fatG": 0.2,
+        "fiberG": 1.2,
+        "sodiumMg": 5
+      },
+      "portions": [
+        [
+          "m",
+          "בינונית",
+          123
+        ]
+      ]
+    },
+    {
+      "id": "cucumber",
+      "name": "מלפפון",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 15,
+        "proteinG": 0.7,
+        "carbsG": 3.6,
+        "fatG": 0.1,
+        "fiberG": 0.5,
+        "sodiumMg": 2
+      },
+      "portions": [
+        [
+          "m",
+          "בינוני",
+          100
+        ]
+      ]
+    },
+    {
+      "id": "olive",
+      "name": "שמן זית",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 884,
+        "proteinG": 0,
+        "carbsG": 0,
+        "fatG": 100,
+        "fiberG": 0,
+        "sodiumMg": 2
+      },
+      "portions": [
+        [
+          "tsp",
+          "כפית",
+          4.5
+        ],
+        [
+          "tbsp",
+          "כף",
+          13.5
+        ]
+      ]
+    },
+    {
+      "id": "tahini",
+      "name": "טחינה גולמית",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 595,
+        "proteinG": 17,
+        "carbsG": 21,
+        "fatG": 54,
+        "fiberG": 9,
+        "sodiumMg": 115
+      },
+      "portions": [
+        [
+          "tbsp",
+          "כף",
+          15
+        ]
+      ]
+    },
+    {
+      "id": "hummus",
+      "name": "חומוס מוכן",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 240,
+        "proteinG": 7,
+        "carbsG": 16,
+        "fatG": 16,
+        "fiberG": 5,
+        "sodiumMg": 400
+      },
+      "aliases": [
+        "חומוס",
+        "ממרח חומוס"
+      ],
+      "portions": [
+        [
+          "tbsp",
+          "כף",
+          15
+        ]
+      ]
+    },
+    {
+      "id": "pita",
+      "name": "פיתה לבנה",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 275,
+        "proteinG": 9,
+        "carbsG": 56,
+        "fatG": 1.2,
+        "fiberG": 2.2,
+        "sodiumMg": 536
+      },
+      "portions": [
+        [
+          "half",
+          "חצי פיתה",
+          30
+        ],
+        [
+          "one",
+          "פיתה",
+          60
+        ]
+      ]
+    },
+    {
+      "id": "falafel",
+      "name": "פלאפל מטוגן",
+      "categories": [
+        "legumes"
+      ],
+      "per100g": {
+        "kcal": 333,
+        "proteinG": 13,
+        "carbsG": 32,
+        "fatG": 18,
+        "fiberG": 5,
+        "sodiumMg": 294
+      },
+      "portions": [
+        [
+          "ball",
+          "כדור",
+          20
+        ]
+      ]
+    },
+    {
+      "id": "shakshuka",
+      "name": "שקשוקה ביתית",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 110,
+        "proteinG": 6,
+        "carbsG": 5,
+        "fatG": 7,
+        "fiberG": 1.2,
+        "sodiumMg": 260
+      }
+    },
+    {
+      "id": "couscous",
+      "name": "קוסקוס מבושל",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 112,
+        "proteinG": 3.8,
+        "carbsG": 23.2,
+        "fatG": 0.2,
+        "fiberG": 1.4,
+        "sodiumMg": 5
+      },
+      "portions": [
+        [
+          "cup",
+          "כוס מבושלת",
+          157
+        ]
+      ]
+    },
+    {
+      "id": "ptitim",
+      "name": "פתיתים מבושלים",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 150,
+        "proteinG": 5,
+        "carbsG": 30,
+        "fatG": 1,
+        "fiberG": 1.4,
+        "sodiumMg": 5
+      },
+      "aliases": [
+        "פתיתים"
+      ]
+    },
+    {
+      "id": "schnitzel",
+      "name": "שניצל עוף מטוגן",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 260,
+        "proteinG": 22,
+        "carbsG": 16,
+        "fatG": 12,
+        "fiberG": 1,
+        "sodiumMg": 450
+      },
+      "aliases": [
+        "שניצל"
+      ]
+    },
+    {
+      "id": "shawarma",
+      "name": "שווארמה הודו",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 210,
+        "proteinG": 26,
+        "carbsG": 2,
+        "fatG": 11,
+        "fiberG": 0,
+        "sodiumMg": 550
+      }
+    },
+    {
+      "id": "cottage",
+      "name": "קוטג׳ 5%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 98,
+        "proteinG": 11,
+        "carbsG": 3,
+        "fatG": 5,
+        "fiberG": 0,
+        "sodiumMg": 350
+      },
+      "aliases": [
+        "קוטג",
+        "קוטג׳"
+      ],
+      "portions": [
+        [
+          "pot",
+          "גביע",
+          250
+        ]
+      ]
+    },
+    {
+      "id": "white-cheese",
+      "name": "גבינה לבנה 5%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 98,
+        "proteinG": 9,
+        "carbsG": 4,
+        "fatG": 5,
+        "fiberG": 0,
+        "sodiumMg": 200
+      },
+      "portions": [
+        [
+          "tbsp",
+          "כף",
+          20
+        ]
+      ]
+    },
+    {
+      "id": "egg",
+      "name": "ביצה קשה ללא קליפה",
+      "categories": [
+        "eggs"
+      ],
+      "per100g": {
+        "kcal": 155,
+        "proteinG": 12.6,
+        "carbsG": 1.1,
+        "fatG": 10.6,
+        "fiberG": 0,
+        "sodiumMg": 124
+      },
+      "aliases": [
+        "ביצים קשות",
+        "ביצה קשה"
+      ],
+      "portions": [
+        [
+          "s",
+          "Small · קטנה",
+          38
+        ],
+        [
+          "m",
+          "Medium · בינונית",
+          44
+        ],
+        [
+          "l",
+          "Large · גדולה",
+          50
+        ],
+        [
+          "xl",
+          "XL · גדולה מאוד",
+          56
+        ]
+      ]
+    },
+    {
+      "id": "tuna",
+      "name": "טונה במים מסוננת",
+      "categories": [
+        "canned",
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 116,
+        "proteinG": 26,
+        "carbsG": 0,
+        "fatG": 1,
+        "fiberG": 0,
+        "sodiumMg": 247
+      }
+    },
+    {
+      "id": "salmon",
+      "name": "סלמון אפוי",
+      "categories": [
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 206,
+        "proteinG": 22,
+        "carbsG": 0,
+        "fatG": 12,
+        "fiberG": 0,
+        "sodiumMg": 59
+      }
+    },
+    {
+      "id": "lentils",
+      "name": "עדשים מבושלות",
+      "categories": [
+        "legumes"
+      ],
+      "per100g": {
+        "kcal": 116,
+        "proteinG": 9,
+        "carbsG": 20,
+        "fatG": 0.4,
+        "fiberG": 7.9,
+        "sodiumMg": 2
+      }
+    },
+    {
+      "id": "tofu",
+      "name": "טופו טבעי",
+      "categories": [
+        "legumes"
+      ],
+      "per100g": {
+        "kcal": 144,
+        "proteinG": 17,
+        "carbsG": 3,
+        "fatG": 9,
+        "fiberG": 2,
+        "sodiumMg": 14
+      }
+    },
+    {
+      "id": "yogurt",
+      "name": "יוגורט טבעי 3%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 61,
+        "proteinG": 3.5,
+        "carbsG": 4.7,
+        "fatG": 3.3,
+        "fiberG": 0,
+        "sodiumMg": 46
+      },
+      "portions": [
+        [
+          "pot",
+          "גביע",
+          150
+        ]
+      ]
+    },
+    {
+      "id": "oats",
+      "name": "שיבולת שועל יבשה",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 379,
+        "proteinG": 13.2,
+        "carbsG": 67.7,
+        "fatG": 6.5,
+        "fiberG": 10.1,
+        "sodiumMg": 2
+      },
+      "portions": [
+        [
+          "cup",
+          "כוס יבשה",
+          80
+        ]
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "לחם מלא",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 247,
+        "proteinG": 13,
+        "carbsG": 41,
+        "fatG": 4.2,
+        "fiberG": 7,
+        "sodiumMg": 400
+      },
+      "aliases": [
+        "לחם בריא",
+        "לחם מחיטה מלאה"
+      ],
+      "portions": [
+        [
+          "slice",
+          "פרוסה",
+          30
+        ]
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "פסטה מבושלת",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 158,
+        "proteinG": 5.8,
+        "carbsG": 30.9,
+        "fatG": 0.9,
+        "fiberG": 1.8,
+        "sodiumMg": 1
+      },
+      "portions": [
+        [
+          "cup",
+          "כוס מבושלת",
+          140
+        ]
+      ]
+    },
+    {
+      "id": "quinoa",
+      "name": "קינואה מבושלת",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 120,
+        "proteinG": 4.4,
+        "carbsG": 21.3,
+        "fatG": 1.9,
+        "fiberG": 2.8,
+        "sodiumMg": 7
+      },
+      "portions": [
+        [
+          "cup",
+          "כוס מבושלת",
+          185
+        ]
+      ]
+    },
+    {
+      "id": "avocado",
+      "name": "אבוקדו",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 160,
+        "proteinG": 2,
+        "carbsG": 8.5,
+        "fatG": 14.7,
+        "fiberG": 6.7,
+        "sodiumMg": 7
+      },
+      "portions": [
+        [
+          "half",
+          "חצי אבוקדו",
+          75
+        ]
+      ]
+    },
+    {
+      "id": "almond",
+      "name": "שקדים טבעיים",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 579,
+        "proteinG": 21,
+        "carbsG": 22,
+        "fatG": 50,
+        "fiberG": 12.5,
+        "sodiumMg": 1
+      },
+      "portions": [
+        [
+          "one",
+          "שקד",
+          1.2
+        ]
+      ]
+    },
+    {
+      "id": "banana",
+      "name": "בננה ללא קליפה",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 89,
+        "proteinG": 1.1,
+        "carbsG": 22.8,
+        "fatG": 0.3,
+        "fiberG": 2.6,
+        "sodiumMg": 1
+      },
+      "portions": [
+        [
+          "s",
+          "קטנה",
+          100
+        ],
+        [
+          "m",
+          "בינונית",
+          118
+        ],
+        [
+          "l",
+          "גדולה",
+          136
+        ]
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "תפוח עץ",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 52,
+        "proteinG": 0.3,
+        "carbsG": 13.8,
+        "fatG": 0.2,
+        "fiberG": 2.4,
+        "sodiumMg": 1
+      },
+      "portions": [
+        [
+          "s",
+          "קטן",
+          149
+        ],
+        [
+          "m",
+          "בינוני",
+          182
+        ],
+        [
+          "l",
+          "גדול",
+          223
+        ]
+      ]
+    },
+    {
+      "id": "date",
+      "name": "תמר מג׳הול ללא גלעין",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 277,
+        "proteinG": 1.8,
+        "carbsG": 75,
+        "fatG": 0.2,
+        "fiberG": 6.7,
+        "sodiumMg": 1
+      },
+      "portions": [
+        [
+          "one",
+          "תמר",
+          24
+        ]
+      ]
+    },
+    {
+      "id": "sweet-potato",
+      "name": "בטטה אפויה",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 90,
+        "proteinG": 2,
+        "carbsG": 20.7,
+        "fatG": 0.2,
+        "fiberG": 3.3,
+        "sodiumMg": 36
+      }
+    },
+    {
+      "id": "broccoli",
+      "name": "ברוקולי מבושל",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 35,
+        "proteinG": 2.4,
+        "carbsG": 7.2,
+        "fatG": 0.4,
+        "fiberG": 3.3,
+        "sodiumMg": 41
+      }
+    },
+    {
+      "id": "carrot",
+      "name": "גזר",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 41,
+        "proteinG": 0.9,
+        "carbsG": 9.6,
+        "fatG": 0.2,
+        "fiberG": 2.8,
+        "sodiumMg": 69
+      },
+      "portions": [
+        [
+          "m",
+          "בינוני",
+          61
+        ]
+      ]
+    },
+    {
+      "id": "fried-egg",
+      "name": "ביצת עין ללא שמן",
+      "categories": [
+        "eggs"
+      ],
+      "per100g": {
+        "kcal": 155,
+        "proteinG": 12.6,
+        "carbsG": 1.1,
+        "fatG": 10.6,
+        "fiberG": 0,
+        "sodiumMg": 124
+      },
+      "portions": [
+        [
+          "s",
+          "Small · קטנה",
+          38
+        ],
+        [
+          "m",
+          "Medium · בינונית",
+          44
+        ],
+        [
+          "l",
+          "Large · גדולה",
+          50
+        ],
+        [
+          "xl",
+          "XL · גדולה מאוד",
+          56
+        ]
+      ]
+    },
+    {
+      "id": "scrambled-egg",
+      "name": "ביצה מקושקשת ללא שמן או חלב",
+      "categories": [
+        "eggs"
+      ],
+      "per100g": {
+        "kcal": 155,
+        "proteinG": 12.6,
+        "carbsG": 1.1,
+        "fatG": 10.6,
+        "fiberG": 0,
+        "sodiumMg": 124
+      },
+      "portions": [
+        [
+          "s",
+          "Small · קטנה",
+          38
+        ],
+        [
+          "m",
+          "Medium · בינונית",
+          44
+        ],
+        [
+          "l",
+          "Large · גדולה",
+          50
+        ],
+        [
+          "xl",
+          "XL · גדולה מאוד",
+          56
+        ]
+      ]
+    },
+    {
+      "id": "omelette",
+      "name": "חביתה ללא שמן",
+      "categories": [
+        "eggs"
+      ],
+      "per100g": {
+        "kcal": 155,
+        "proteinG": 12.6,
+        "carbsG": 1.1,
+        "fatG": 10.6,
+        "fiberG": 0,
+        "sodiumMg": 124
+      },
+      "portions": [
+        [
+          "s",
+          "Small · קטנה",
+          38
+        ],
+        [
+          "m",
+          "Medium · בינונית",
+          44
+        ],
+        [
+          "l",
+          "Large · גדולה",
+          50
+        ],
+        [
+          "xl",
+          "XL · גדולה מאוד",
+          56
+        ]
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "קפה שחור ללא חלב וסוכר",
+      "categories": [
+        "drinks"
+      ],
+      "per100g": {
+        "kcal": 1,
+        "proteinG": 0.1,
+        "carbsG": 0,
+        "fatG": 0,
+        "fiberG": 0,
+        "sodiumMg": 2
+      },
+      "portions": [
+        [
+          "cup",
+          "כוס קפה מוכן",
+          200
+        ]
+      ]
+    },
+    {
+      "id": "cookie",
+      "name": "עוגיית חמאה · אומדן כללי",
+      "categories": [
+        "snacks"
+      ],
+      "per100g": {
+        "kcal": 500,
+        "proteinG": 6,
+        "carbsG": 65,
+        "fatG": 24,
+        "fiberG": 2,
+        "sodiumMg": 300
+      },
+      "portions": [
+        [
+          "one",
+          "עוגייה קטנה",
+          10
+        ]
+      ]
+    },
+    {
+      "id": "milk",
+      "name": "חלב 3%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 60,
+        "proteinG": 3.3,
+        "carbsG": 4.8,
+        "fatG": 3,
+        "fiberG": 0,
+        "sodiumMg": 45
+      }
+    },
+    {
+      "id": "sugar",
+      "name": "סוכר לבן",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 400,
+        "proteinG": 0,
+        "carbsG": 100,
+        "fatG": 0,
+        "fiberG": 0,
+        "sodiumMg": 0
+      },
+      "portions": [
+        [
+          "tsp",
+          "כפית",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "toast",
+      "name": "טוסט גבינה צהובה",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 275,
+        "proteinG": 13,
+        "carbsG": 29,
+        "fatG": 12,
+        "fiberG": 2,
+        "sodiumMg": 530
+      },
+      "aliases": [
+        "טוסט גבינה"
+      ],
+      "portions": [
+        [
+          "toast",
+          "טוסט אחד",
+          180
+        ]
+      ]
+    },
+    {
+      "id": "salad",
+      "name": "סלט ירקות ללא שמן",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 25,
+        "proteinG": 1,
+        "carbsG": 5,
+        "fatG": 0.2,
+        "fiberG": 2,
+        "sodiumMg": 10
+      }
+    },
+    {
+      "id": "soup",
+      "name": "מרק ירקות ביתי",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 45,
+        "proteinG": 2,
+        "carbsG": 8,
+        "fatG": 1,
+        "fiberG": 2,
+        "sodiumMg": 220
+      }
+    },
+    {
+      "id": "labneh",
+      "name": "לבנה 5%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 100,
+        "proteinG": 8,
+        "carbsG": 5,
+        "fatG": 5,
+        "fiberG": 0,
+        "sodiumMg": 350
+      }
+    },
+    {
+      "id": "burekas",
+      "name": "בורקס גבינה",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 330,
+        "proteinG": 8,
+        "carbsG": 31,
+        "fatG": 19,
+        "fiberG": 2,
+        "sodiumMg": 490
+      }
+    },
+    {
+      "id": "granola",
+      "name": "גרנולה",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 450,
+        "proteinG": 10,
+        "carbsG": 64,
+        "fatG": 17,
+        "fiberG": 7,
+        "sodiumMg": 180
+      }
+    },
+    {
+      "id": "pancake",
+      "name": "פנקייק",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 225,
+        "proteinG": 6,
+        "carbsG": 32,
+        "fatG": 8,
+        "fiberG": 1,
+        "sodiumMg": 400
+      }
+    },
+    {
+      "id": "tahini-ready",
+      "name": "טחינה מוכנה",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 300,
+        "proteinG": 9,
+        "carbsG": 11,
+        "fatG": 26,
+        "fiberG": 3,
+        "sodiumMg": 400
+      }
+    },
+    {
+      "id": "meatballs",
+      "name": "קציצות בקר מבושלות",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 220,
+        "proteinG": 19,
+        "carbsG": 8,
+        "fatG": 13,
+        "fiberG": 1,
+        "sodiumMg": 400
+      }
+    },
+    {
+      "id": "mujadara",
+      "name": "מג׳דרה ביתית",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 150,
+        "proteinG": 6,
+        "carbsG": 25,
+        "fatG": 3,
+        "fiberG": 4,
+        "sodiumMg": 250
+      }
+    },
+    {
+      "id": "fish",
+      "name": "דג אפוי",
+      "categories": [
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 140,
+        "proteinG": 25,
+        "carbsG": 0,
+        "fatG": 4,
+        "fiberG": 0,
+        "sodiumMg": 65
+      },
+      "aliases": [
+        "דג"
+      ]
+    },
+    {
+      "id": "beans",
+      "name": "שעועית מבושלת",
+      "categories": [
+        "legumes"
+      ],
+      "per100g": {
+        "kcal": 127,
+        "proteinG": 9,
+        "carbsG": 23,
+        "fatG": 0.5,
+        "fiberG": 6,
+        "sodiumMg": 5
+      }
+    },
+    {
+      "id": "baked-potato",
+      "name": "תפוח אדמה אפוי",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 93,
+        "proteinG": 2.5,
+        "carbsG": 21,
+        "fatG": 0.1,
+        "fiberG": 2,
+        "sodiumMg": 7
+      }
+    },
+    {
+      "id": "salmon-smoked",
+      "name": "סלמון מעושן",
+      "categories": [
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 117,
+        "proteinG": 18,
+        "carbsG": 0,
+        "fatG": 4,
+        "fiberG": 0,
+        "sodiumMg": 670
+      }
+    },
+    {
+      "id": "cheese",
+      "name": "גבינה צהובה 28%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 350,
+        "proteinG": 25,
+        "carbsG": 0,
+        "fatG": 28,
+        "fiberG": 0,
+        "sodiumMg": 700
+      }
+    },
+    {
+      "id": "tuna-salad",
+      "name": "סלט טונה ללא מיונז",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 120,
+        "proteinG": 18,
+        "carbsG": 4,
+        "fatG": 4,
+        "fiberG": 1,
+        "sodiumMg": 300
+      }
+    },
+    {
+      "id": "rice-brown",
+      "name": "אורז מלא מבושל",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 123,
+        "proteinG": 2.7,
+        "carbsG": 26,
+        "fatG": 0.9,
+        "fiberG": 1.6,
+        "sodiumMg": 4
+      },
+      "aliases": [
+        "אורז חום"
+      ]
+    },
+    {
+      "id": "fruit",
+      "name": "תותים",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 32,
+        "proteinG": 0.7,
+        "carbsG": 7.7,
+        "fatG": 0.3,
+        "fiberG": 2,
+        "sodiumMg": 1
+      }
+    },
+    {
+      "id": "orange",
+      "name": "תפוז",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 47,
+        "proteinG": 0.9,
+        "carbsG": 12,
+        "fatG": 0.1,
+        "fiberG": 2.4,
+        "sodiumMg": 0
+      }
+    },
+    {
+      "id": "chocolate",
+      "name": "שוקולד מריר",
+      "categories": [
+        "snacks"
+      ],
+      "per100g": {
+        "kcal": 600,
+        "proteinG": 8,
+        "carbsG": 46,
+        "fatG": 43,
+        "fiberG": 11,
+        "sodiumMg": 20
+      }
+    },
+    {
+      "id": "crackers",
+      "name": "קרקרים",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 430,
+        "proteinG": 9,
+        "carbsG": 70,
+        "fatG": 13,
+        "fiberG": 3,
+        "sodiumMg": 650
+      }
+    },
+    {
+      "id": "peanut",
+      "name": "חמאת בוטנים",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 590,
+        "proteinG": 25,
+        "carbsG": 20,
+        "fatG": 50,
+        "fiberG": 6,
+        "sodiumMg": 400
+      }
+    },
+    {
+      "id": "whole-pita",
+      "name": "פיתה מחיטה מלאה",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 260,
+        "proteinG": 10,
+        "carbsG": 49,
+        "fatG": 3,
+        "fiberG": 6,
+        "sodiumMg": 480
+      }
+    },
+    {
+      "id": "rye-bread",
+      "name": "לחם שיפון",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 259,
+        "proteinG": 8.5,
+        "carbsG": 48,
+        "fatG": 3.3,
+        "fiberG": 5.8,
+        "sodiumMg": 600
+      }
+    },
+    {
+      "id": "white-bread",
+      "name": "לחם לבן",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 266,
+        "proteinG": 9,
+        "carbsG": 49,
+        "fatG": 3.3,
+        "fiberG": 2.7,
+        "sodiumMg": 490
+      }
+    },
+    {
+      "id": "spelt-bread",
+      "name": "לחם כוסמין מלא",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 245,
+        "proteinG": 10,
+        "carbsG": 45,
+        "fatG": 3,
+        "fiberG": 6,
+        "sodiumMg": 460
+      }
+    },
+    {
+      "id": "challah",
+      "name": "חלה",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 287,
+        "proteinG": 9,
+        "carbsG": 48,
+        "fatG": 7,
+        "fiberG": 2,
+        "sodiumMg": 430
+      }
+    },
+    {
+      "id": "bulgur",
+      "name": "בורגול מבושל",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 83,
+        "proteinG": 3.1,
+        "carbsG": 18.6,
+        "fatG": 0.2,
+        "fiberG": 4.5,
+        "sodiumMg": 5
+      }
+    },
+    {
+      "id": "matzah",
+      "name": "מצה",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 395,
+        "proteinG": 10,
+        "carbsG": 82,
+        "fatG": 1.4,
+        "fiberG": 3,
+        "sodiumMg": 20
+      }
+    },
+    {
+      "id": "rice-cakes",
+      "name": "פריכיות אורז",
+      "categories": [
+        "carbs"
+      ],
+      "per100g": {
+        "kcal": 387,
+        "proteinG": 8,
+        "carbsG": 81,
+        "fatG": 3,
+        "fiberG": 4,
+        "sodiumMg": 25
+      }
+    },
+    {
+      "id": "pepper",
+      "name": "פלפל אדום",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 31,
+        "proteinG": 1,
+        "carbsG": 6,
+        "fatG": 0.3,
+        "fiberG": 2.1,
+        "sodiumMg": 4
+      }
+    },
+    {
+      "id": "zucchini",
+      "name": "קישוא מבושל",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 17,
+        "proteinG": 1.2,
+        "carbsG": 3,
+        "fatG": 0.3,
+        "fiberG": 1,
+        "sodiumMg": 8
+      }
+    },
+    {
+      "id": "cauliflower",
+      "name": "כרובית מבושלת",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 23,
+        "proteinG": 1.8,
+        "carbsG": 4.1,
+        "fatG": 0.5,
+        "fiberG": 2.3,
+        "sodiumMg": 15
+      }
+    },
+    {
+      "id": "cabbage",
+      "name": "כרוב לבן",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 25,
+        "proteinG": 1.3,
+        "carbsG": 5.8,
+        "fatG": 0.1,
+        "fiberG": 2.5,
+        "sodiumMg": 18
+      }
+    },
+    {
+      "id": "eggplant",
+      "name": "חציל אפוי ללא שמן",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 35,
+        "proteinG": 0.8,
+        "carbsG": 8.7,
+        "fatG": 0.2,
+        "fiberG": 2.5,
+        "sodiumMg": 1
+      }
+    },
+    {
+      "id": "beet",
+      "name": "סלק מבושל",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 44,
+        "proteinG": 1.7,
+        "carbsG": 10,
+        "fatG": 0.2,
+        "fiberG": 2,
+        "sodiumMg": 77
+      }
+    },
+    {
+      "id": "onion",
+      "name": "בצל",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 40,
+        "proteinG": 1.1,
+        "carbsG": 9.3,
+        "fatG": 0.1,
+        "fiberG": 1.7,
+        "sodiumMg": 4
+      }
+    },
+    {
+      "id": "spinach",
+      "name": "תרד טרי",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 23,
+        "proteinG": 2.9,
+        "carbsG": 3.6,
+        "fatG": 0.4,
+        "fiberG": 2.2,
+        "sodiumMg": 79
+      }
+    },
+    {
+      "id": "mushroom",
+      "name": "פטריות שמפיניון",
+      "categories": [
+        "vegetables"
+      ],
+      "per100g": {
+        "kcal": 22,
+        "proteinG": 3.1,
+        "carbsG": 3.3,
+        "fatG": 0.3,
+        "fiberG": 1,
+        "sodiumMg": 5
+      }
+    },
+    {
+      "id": "pear",
+      "name": "אגס",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 57,
+        "proteinG": 0.4,
+        "carbsG": 15.2,
+        "fatG": 0.1,
+        "fiberG": 3.1,
+        "sodiumMg": 1
+      }
+    },
+    {
+      "id": "grapes",
+      "name": "ענבים",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 69,
+        "proteinG": 0.7,
+        "carbsG": 18,
+        "fatG": 0.2,
+        "fiberG": 0.9,
+        "sodiumMg": 2
+      }
+    },
+    {
+      "id": "watermelon",
+      "name": "אבטיח ללא קליפה",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 30,
+        "proteinG": 0.6,
+        "carbsG": 7.6,
+        "fatG": 0.2,
+        "fiberG": 0.4,
+        "sodiumMg": 1
+      }
+    },
+    {
+      "id": "melon",
+      "name": "מלון ללא קליפה",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 34,
+        "proteinG": 0.8,
+        "carbsG": 8.2,
+        "fatG": 0.2,
+        "fiberG": 0.9,
+        "sodiumMg": 16
+      }
+    },
+    {
+      "id": "mango",
+      "name": "מנגו ללא קליפה",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 60,
+        "proteinG": 0.8,
+        "carbsG": 15,
+        "fatG": 0.4,
+        "fiberG": 1.6,
+        "sodiumMg": 1
+      }
+    },
+    {
+      "id": "pomegranate",
+      "name": "גרגרי רימון",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 83,
+        "proteinG": 1.7,
+        "carbsG": 18.7,
+        "fatG": 1.2,
+        "fiberG": 4,
+        "sodiumMg": 3
+      }
+    },
+    {
+      "id": "peach",
+      "name": "אפרסק",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 39,
+        "proteinG": 0.9,
+        "carbsG": 9.5,
+        "fatG": 0.3,
+        "fiberG": 1.5,
+        "sodiumMg": 0
+      }
+    },
+    {
+      "id": "clementine",
+      "name": "קלמנטינה ללא קליפה",
+      "categories": [
+        "fruit"
+      ],
+      "per100g": {
+        "kcal": 47,
+        "proteinG": 0.9,
+        "carbsG": 12,
+        "fatG": 0.2,
+        "fiberG": 1.7,
+        "sodiumMg": 1
+      }
+    },
+    {
+      "id": "pargit",
+      "name": "פרגית צלויה ללא עור",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 209,
+        "proteinG": 26,
+        "carbsG": 0,
+        "fatG": 11,
+        "fiberG": 0,
+        "sodiumMg": 90
+      },
+      "aliases": [
+        "פרגיות"
+      ]
+    },
+    {
+      "id": "turkey-breast",
+      "name": "חזה הודו צלוי",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 147,
+        "proteinG": 30,
+        "carbsG": 0,
+        "fatG": 2,
+        "fiberG": 0,
+        "sodiumMg": 55
+      }
+    },
+    {
+      "id": "beef-roast",
+      "name": "צלי בקר רזה",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 190,
+        "proteinG": 29,
+        "carbsG": 0,
+        "fatG": 8,
+        "fiberG": 0,
+        "sodiumMg": 65
+      }
+    },
+    {
+      "id": "kebab",
+      "name": "קבב בקר צלוי",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 250,
+        "proteinG": 19,
+        "carbsG": 4,
+        "fatG": 18,
+        "fiberG": 0.5,
+        "sodiumMg": 520
+      }
+    },
+    {
+      "id": "chicken-baked",
+      "name": "שוק עוף אפויה ללא עור",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 175,
+        "proteinG": 28,
+        "carbsG": 0,
+        "fatG": 6,
+        "fiberG": 0,
+        "sodiumMg": 95
+      }
+    },
+    {
+      "id": "chicken-pastrami",
+      "name": "פסטרמה הודו פרוסה",
+      "categories": [
+        "meat"
+      ],
+      "per100g": {
+        "kcal": 110,
+        "proteinG": 18,
+        "carbsG": 4,
+        "fatG": 2,
+        "fiberG": 0,
+        "sodiumMg": 900
+      }
+    },
+    {
+      "id": "tilapia",
+      "name": "אמנון אפוי",
+      "categories": [
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 128,
+        "proteinG": 26,
+        "carbsG": 0,
+        "fatG": 2.7,
+        "fiberG": 0,
+        "sodiumMg": 56
+      }
+    },
+    {
+      "id": "sea-bream",
+      "name": "דניס אפוי",
+      "categories": [
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 160,
+        "proteinG": 23,
+        "carbsG": 0,
+        "fatG": 7,
+        "fiberG": 0,
+        "sodiumMg": 75
+      }
+    },
+    {
+      "id": "cod",
+      "name": "בקלה אפויה",
+      "categories": [
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 105,
+        "proteinG": 23,
+        "carbsG": 0,
+        "fatG": 0.9,
+        "fiberG": 0,
+        "sodiumMg": 78
+      }
+    },
+    {
+      "id": "chraime",
+      "name": "חריימה ביתי",
+      "categories": [
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 135,
+        "proteinG": 16,
+        "carbsG": 5,
+        "fatG": 6,
+        "fiberG": 1,
+        "sodiumMg": 370
+      },
+      "aliases": [
+        "חריימה",
+        "חריימי"
+      ]
+    },
+    {
+      "id": "tuna-oil",
+      "name": "טונה בשמן מסוננת",
+      "categories": [
+        "canned",
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 198,
+        "proteinG": 29,
+        "carbsG": 0,
+        "fatG": 8,
+        "fiberG": 0,
+        "sodiumMg": 350
+      }
+    },
+    {
+      "id": "sardines",
+      "name": "סרדינים בשמן מסוננים",
+      "categories": [
+        "canned",
+        "fish"
+      ],
+      "per100g": {
+        "kcal": 208,
+        "proteinG": 25,
+        "carbsG": 0,
+        "fatG": 11,
+        "fiberG": 0,
+        "sodiumMg": 510
+      }
+    },
+    {
+      "id": "canned-corn",
+      "name": "תירס משומר מסונן",
+      "categories": [
+        "canned"
+      ],
+      "per100g": {
+        "kcal": 79,
+        "proteinG": 2.5,
+        "carbsG": 16,
+        "fatG": 1,
+        "fiberG": 2,
+        "sodiumMg": 250
+      }
+    },
+    {
+      "id": "canned-peas",
+      "name": "אפונה משומרת מסוננת",
+      "categories": [
+        "canned"
+      ],
+      "per100g": {
+        "kcal": 69,
+        "proteinG": 4.5,
+        "carbsG": 11,
+        "fatG": 0.5,
+        "fiberG": 4,
+        "sodiumMg": 280
+      }
+    },
+    {
+      "id": "canned-chickpeas",
+      "name": "גרגרי חומוס משומרים מסוננים",
+      "categories": [
+        "canned"
+      ],
+      "per100g": {
+        "kcal": 140,
+        "proteinG": 7,
+        "carbsG": 22,
+        "fatG": 3,
+        "fiberG": 6,
+        "sodiumMg": 300
+      }
+    },
+    {
+      "id": "canned-tomato",
+      "name": "עגבניות מרוסקות משומרות",
+      "categories": [
+        "canned"
+      ],
+      "per100g": {
+        "kcal": 32,
+        "proteinG": 1.6,
+        "carbsG": 7,
+        "fatG": 0.3,
+        "fiberG": 1.9,
+        "sodiumMg": 125
+      }
+    },
+    {
+      "id": "canned-beans",
+      "name": "שעועית לבנה משומרת מסוננת",
+      "categories": [
+        "canned"
+      ],
+      "per100g": {
+        "kcal": 110,
+        "proteinG": 7,
+        "carbsG": 19,
+        "fatG": 0.5,
+        "fiberG": 5,
+        "sodiumMg": 320
+      }
+    },
+    {
+      "id": "pickles",
+      "name": "מלפפון חמוץ",
+      "categories": [
+        "canned"
+      ],
+      "per100g": {
+        "kcal": 12,
+        "proteinG": 0.5,
+        "carbsG": 2.4,
+        "fatG": 0.2,
+        "fiberG": 1,
+        "sodiumMg": 800
+      }
+    },
+    {
+      "id": "olives",
+      "name": "זיתים ירוקים מסוננים",
+      "categories": [
+        "canned"
+      ],
+      "per100g": {
+        "kcal": 145,
+        "proteinG": 1,
+        "carbsG": 4,
+        "fatG": 15,
+        "fiberG": 3,
+        "sodiumMg": 1550
+      }
+    },
+    {
+      "id": "feta",
+      "name": "גבינה בולגרית 5%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 120,
+        "proteinG": 14,
+        "carbsG": 4,
+        "fatG": 5,
+        "fiberG": 0,
+        "sodiumMg": 1050
+      },
+      "aliases": [
+        "פטה",
+        "בולגרית"
+      ]
+    },
+    {
+      "id": "ricotta",
+      "name": "ריקוטה 5%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 115,
+        "proteinG": 11,
+        "carbsG": 5,
+        "fatG": 5,
+        "fiberG": 0,
+        "sodiumMg": 120
+      }
+    },
+    {
+      "id": "mozzarella",
+      "name": "מוצרלה טרייה",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 250,
+        "proteinG": 18,
+        "carbsG": 3,
+        "fatG": 19,
+        "fiberG": 0,
+        "sodiumMg": 450
+      }
+    },
+    {
+      "id": "cream-cheese",
+      "name": "גבינת שמנת 16%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 180,
+        "proteinG": 7,
+        "carbsG": 4,
+        "fatG": 16,
+        "fiberG": 0,
+        "sodiumMg": 330
+      }
+    },
+    {
+      "id": "greek-yogurt",
+      "name": "יוגורט יווני טבעי 2%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 73,
+        "proteinG": 10,
+        "carbsG": 4,
+        "fatG": 2,
+        "fiberG": 0,
+        "sodiumMg": 38
+      }
+    },
+    {
+      "id": "quark",
+      "name": "גבינה לבנה 3%",
+      "categories": [
+        "dairy"
+      ],
+      "per100g": {
+        "kcal": 81,
+        "proteinG": 9,
+        "carbsG": 4,
+        "fatG": 3,
+        "fiberG": 0,
+        "sodiumMg": 200
+      }
+    },
+    {
+      "id": "chickpeas",
+      "name": "גרגרי חומוס מבושלים",
+      "categories": [
+        "legumes"
+      ],
+      "per100g": {
+        "kcal": 164,
+        "proteinG": 8.9,
+        "carbsG": 27.4,
+        "fatG": 2.6,
+        "fiberG": 7.6,
+        "sodiumMg": 7
+      }
+    },
+    {
+      "id": "black-beans",
+      "name": "שעועית שחורה מבושלת",
+      "categories": [
+        "legumes"
+      ],
+      "per100g": {
+        "kcal": 132,
+        "proteinG": 8.9,
+        "carbsG": 23.7,
+        "fatG": 0.5,
+        "fiberG": 8.7,
+        "sodiumMg": 1
+      }
+    },
+    {
+      "id": "edamame",
+      "name": "אדממה קלופה מבושלת",
+      "categories": [
+        "legumes"
+      ],
+      "per100g": {
+        "kcal": 121,
+        "proteinG": 12,
+        "carbsG": 9,
+        "fatG": 5,
+        "fiberG": 5,
+        "sodiumMg": 6
+      }
+    },
+    {
+      "id": "sabra-salad",
+      "name": "סלט קצוץ עם שמן זית",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 65,
+        "proteinG": 1,
+        "carbsG": 5,
+        "fatG": 4.8,
+        "fiberG": 1.5,
+        "sodiumMg": 175
+      }
+    },
+    {
+      "id": "tabbouleh",
+      "name": "טאבולה ביתי",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 120,
+        "proteinG": 3,
+        "carbsG": 16,
+        "fatG": 5,
+        "fiberG": 3,
+        "sodiumMg": 240
+      }
+    },
+    {
+      "id": "egg-salad",
+      "name": "סלט ביצים עם מיונז",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 210,
+        "proteinG": 10,
+        "carbsG": 2,
+        "fatG": 18,
+        "fiberG": 0,
+        "sodiumMg": 340
+      }
+    },
+    {
+      "id": "stuffed-pepper",
+      "name": "פלפל ממולא באורז ובקר",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 136,
+        "proteinG": 7,
+        "carbsG": 15,
+        "fatG": 5,
+        "fiberG": 2,
+        "sodiumMg": 270
+      }
+    },
+    {
+      "id": "lentil-soup",
+      "name": "מרק עדשים ביתי",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 78,
+        "proteinG": 4.5,
+        "carbsG": 11,
+        "fatG": 2,
+        "fiberG": 3,
+        "sodiumMg": 250
+      }
+    },
+    {
+      "id": "sambusak",
+      "name": "סמבוסק חומוס אפוי",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 285,
+        "proteinG": 9,
+        "carbsG": 42,
+        "fatG": 9,
+        "fiberG": 4,
+        "sodiumMg": 480
+      }
+    },
+    {
+      "id": "jahnun",
+      "name": "ג׳חנון",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 345,
+        "proteinG": 6,
+        "carbsG": 47,
+        "fatG": 15,
+        "fiberG": 2,
+        "sodiumMg": 500
+      }
+    },
+    {
+      "id": "malawach",
+      "name": "מלאווח",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 365,
+        "proteinG": 7,
+        "carbsG": 46,
+        "fatG": 17,
+        "fiberG": 2,
+        "sodiumMg": 550
+      }
+    },
+    {
+      "id": "baba-ganoush",
+      "name": "סלט חצילים בטחינה",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 120,
+        "proteinG": 3,
+        "carbsG": 8,
+        "fatG": 9,
+        "fiberG": 3,
+        "sodiumMg": 320
+      }
+    },
+    {
+      "id": "israeli-breakfast",
+      "name": "סלט ירקות וקוטג׳",
+      "categories": [
+        "dishes"
+      ],
+      "per100g": {
+        "kcal": 63,
+        "proteinG": 6,
+        "carbsG": 4,
+        "fatG": 2.5,
+        "fiberG": 1,
+        "sodiumMg": 180
+      }
+    },
+    {
+      "id": "walnut",
+      "name": "אגוזי מלך",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 654,
+        "proteinG": 15,
+        "carbsG": 14,
+        "fatG": 65,
+        "fiberG": 7,
+        "sodiumMg": 2
+      }
+    },
+    {
+      "id": "sesame",
+      "name": "שומשום",
+      "categories": [
+        "pantry"
+      ],
+      "per100g": {
+        "kcal": 573,
+        "proteinG": 18,
+        "carbsG": 23,
+        "fatG": 50,
+        "fiberG": 12,
+        "sodiumMg": 11
+      }
+    },
+    {
+      "id": "tea",
+      "name": "תה ללא סוכר",
+      "categories": [
+        "drinks"
+      ],
+      "per100g": {
+        "kcal": 1,
+        "proteinG": 0,
+        "carbsG": 0.2,
+        "fatG": 0,
+        "fiberG": 0,
+        "sodiumMg": 2
+      }
+    },
+    {
+      "id": "orange-juice",
+      "name": "מיץ תפוזים ללא תוספת סוכר",
+      "categories": [
+        "drinks"
+      ],
+      "per100g": {
+        "kcal": 45,
+        "proteinG": 0.7,
+        "carbsG": 10.4,
+        "fatG": 0.2,
+        "fiberG": 0.2,
+        "sodiumMg": 1
+      }
+    },
+    {
+      "id": "bamba",
+      "name": "חטיף בוטנים תפוח",
+      "categories": [
+        "snacks"
+      ],
+      "per100g": {
+        "kcal": 540,
+        "proteinG": 16,
+        "carbsG": 48,
+        "fatG": 32,
+        "fiberG": 3,
+        "sodiumMg": 470
+      }
+    },
+    {
+      "id": "popcorn",
+      "name": "פופקורן ללא שמן",
+      "categories": [
+        "snacks"
+      ],
+      "per100g": {
+        "kcal": 387,
+        "proteinG": 13,
+        "carbsG": 78,
+        "fatG": 4.5,
+        "fiberG": 15,
+        "sodiumMg": 8
+      }
+    }
+  ]
+}
