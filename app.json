@@ -10,19 +10,40 @@
       "adaptiveIcon": {
         "foregroundImage": "./app-icon.png",
         "backgroundColor": "#f4f2e8"
-      }
+      },
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
     },
     "ios": {
       "bundleIdentifier": "app.ketzev.mobile",
       "supportsTablet": true,
       "infoPlist": {
         "NSCameraUsageDescription": "המצלמה משמשת לצילום הארוחות ששומרים ביומן קצב.",
-        "NSPhotoLibraryUsageDescription": "אפשר לבחור תמונה ולהוסיף אותה לארוחה בקצב."
+        "NSPhotoLibraryUsageDescription": "אפשר לבחור תמונה ולהוסיף אותה לארוחה בקצב.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "plugins": [
-      ["expo-camera", { "cameraPermission": "המצלמה משמשת לצילום ארוחות ביומן קצב.", "recordAudioAndroid": false }],
-      ["expo-image-picker", { "photosPermission": "אפשר לבחור תמונה ולהוסיף אותה לארוחה בקצב.", "microphonePermission": false }]
-    ]
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "המצלמה משמשת לצילום ארוחות ביומן קצב.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "אפשר לבחור תמונה ולהוסיף אותה לארוחה בקצב.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "93ce0483-7b50-4d3e-837c-5e633f5a066b"
+      }
+    }
   }
 }
