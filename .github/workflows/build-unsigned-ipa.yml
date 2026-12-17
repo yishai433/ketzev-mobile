@@ -69,6 +69,7 @@ jobs:
             -destination 'generic/platform=iOS' \
             -archivePath "$PWD/build/Ketzev.xcarchive" \
             -quiet \
+            -disableAutomaticPackageResolution \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             archive > build/xcodebuild.log 2>&1
@@ -82,6 +83,14 @@ jobs:
           fi
 
       - name: Upload Xcode diagnostics
+        if: always()
+        run: |
+          if [ -f build/xcodebuild.log ]; then
+            echo '---- FULL XCODEBUILD LOG ----'
+            cat build/xcodebuild.log
+          fi
+
+      - name: Upload Xcode diagnostics artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
