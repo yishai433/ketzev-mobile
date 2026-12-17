@@ -8,7 +8,8 @@ on:
 jobs:
   build-unsigned-ipa:
     name: Build unsigned IPA on macOS
-    runs-on: macos-14
+    # Intel macOS runner is broadly available on GitHub's free tier.
+    runs-on: macos-13
     timeout-minutes: 45
 
     steps:
