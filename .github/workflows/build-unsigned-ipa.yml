@@ -84,14 +84,6 @@ jobs:
 
       - name: Upload Xcode diagnostics
         if: always()
-        run: |
-          if [ -f build/xcodebuild.log ]; then
-            echo '---- FULL XCODEBUILD LOG ----'
-            cat build/xcodebuild.log
-          fi
-
-      - name: Upload Xcode diagnostics artifact
-        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: xcode-diagnostics
