@@ -70,15 +70,13 @@ jobs:
             -archivePath "$PWD/build/Ketzev.xcarchive" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
-            archive 2>&1 | tee build/xcodebuild.log
-          status=${PIPESTATUS[0]}
+            archive > build/xcodebuild.log 2>&1
+          status=$?
           set -e
           if [ "$status" -ne 0 ]; then
             echo "xcodebuild failed with exit code $status"
             echo "---- xcodebuild errors ----"
-            grep -n -E 'error:|fatal error:|BUILD FAILED|SwiftCompile|CompileSwift|CodeSign' build/xcodebuild.log | tail -n 120 || true
-            echo "---- xcodebuild tail ----"
-            tail -n 160 build/xcodebuild.log
+            grep -n -i -E 'error|failed|fatal|clang|swiftc|codesign' build/xcodebuild.log | tail -n 240 || true
             exit "$status"
           fi
 
