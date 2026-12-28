@@ -56,6 +56,16 @@ jobs:
           echo "Using workspace: $WORKSPACE"
           echo "Using scheme: $SCHEME"
 
+      - name: Resolve Xcode package dependencies
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -resolvePackageDependencies \
+            -workspace "${{ steps.xcode.outputs.workspace }}" \
+            -scheme "${{ steps.xcode.outputs.scheme }}" \
+            -clonedSourcePackagesDirPath "$RUNNER_TEMP/SourcePackages" \
+            > build-package-resolution.log 2>&1
+
       - name: Archive without code signing
         run: |
           set -euo pipefail
@@ -68,6 +78,7 @@ jobs:
             -sdk iphoneos \
             -destination 'generic/platform=iOS' \
             -archivePath "$PWD/build/Ketzev.xcarchive" \
+            -clonedSourcePackagesDirPath "$RUNNER_TEMP/SourcePackages" \
             -quiet \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
@@ -88,6 +99,7 @@ jobs:
           name: xcode-diagnostics
           path: |
             build/xcodebuild.log
+            build-package-resolution.log
             ios/**/*.log
           if-no-files-found: ignore
           retention-days: 7
