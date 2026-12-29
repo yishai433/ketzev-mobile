@@ -14,7 +14,7 @@ jobs:
     name: Build unsigned IPA on macOS
     # Use Intel capacity and Xcode with the Swift interop fixes Expo needs.
     runs-on: macos-26-intel
-    timeout-minutes: 45
+    timeout-minutes: 120
 
     steps:
       - name: Checkout
@@ -124,10 +124,17 @@ jobs:
             echo "No .app was found in the archive" >&2
             exit 1
           fi
+          plutil -lint "$APP_PATH/Info.plist"
+          EXECUTABLE="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$APP_PATH/Info.plist")"
+          test -s "$APP_PATH/$EXECUTABLE"
+          lipo -verify_arch arm64 "$APP_PATH/$EXECUTABLE"
+          test -s "$APP_PATH/main.jsbundle"
           rm -rf build/Payload
           mkdir -p build/Payload
           cp -R "$APP_PATH" build/Payload/
           (cd build && zip -qry Ketzev-unsigned.ipa Payload)
+          unzip -tq build/Ketzev-unsigned.ipa
+          shasum -a 256 build/Ketzev-unsigned.ipa
 
       - name: Upload unsigned IPA
         uses: actions/upload-artifact@v4
